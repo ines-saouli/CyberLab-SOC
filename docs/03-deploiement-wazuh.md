@@ -10,7 +10,7 @@ Déployer une solution centralisée de supervision de sécurité permettant la c
 Wazuh est une solution open source de sécurité intégrant des fonctionnalités SIEM et XDR.
 
 Les principales fonctionnalités étudiées dans ce projet sont :
-
+ 
 - Analyse des journaux de sécurité.
 - Détection des menaces.
 - Détection des vulnérabilités.
