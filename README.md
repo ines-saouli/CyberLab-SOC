@@ -145,11 +145,21 @@ Les trois services sont opérationnels.
 
 *Dashboard initial avant le déploiement des agents.*
 
+
+## 🖥️ Premier endpoint supervisé
+
+Le premier agent Windows a été déployé et enregistré avec succès auprès du serveur Wazuh.
+
+![Agent Windows actif](screenshots/07-windows-agent-active.png)
+
 ## 📚 Documentation technique
 
-La documentation sera enrichie progressivement au cours du projet.
-
-Elle présentera les choix techniques, les configurations réalisées, les tests de validation ainsi que les difficultés rencontrées et leurs solutions.
+| Documentation | Contenu |
+|---|---|
+| [Architecture réseau](docs/01-architecture.md) | Topologie et adressage IP |
+| [Infrastructure](docs/02-infrastructure.md) | Virtualisation et administration système |
+| [Déploiement Wazuh](docs/03-deploiement-wazuh.md) | Installation et validation du SIEM/XDR |
+| [Déploiement des agents](docs/04-deploiement-agents.md) | Supervision des endpoints |
 
 ## 🧠 Compétences mobilisées
 
