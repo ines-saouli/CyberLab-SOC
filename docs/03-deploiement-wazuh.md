@@ -87,7 +87,7 @@ sudo systemctl status wazuh-dashboard --no-pager
 | wazuh-dashboard | Active (running) |
 
 ![Validation du Manager Wazuh](../screenshots/05-wazuh-manager.png)
-![Validation du Indexer + Dashboard Wazuh](../screenshots/05.1-wazuh-index-dashboard.png)
+![Validation du Indexer + Dashboard Wazuh](../screenshots/05.1wazuh-indexer-dashboard.png)
 
 ## 7. Accès au Dashboard
 
@@ -95,7 +95,7 @@ L'interface web est accessible depuis le PC hôte à l'adresse :
 
 `https://192.168.50.10`
 
-![Dashboard initial](../screenshots/wazuh-dashboard-initial.png)
+![Dashboard initial](../screenshots/06-wazuh-indexer-dashboard.png)
 
 Ce premier Dashboard a été obtenu avant le déploiement des agents.
 
