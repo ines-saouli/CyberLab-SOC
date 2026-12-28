@@ -1,1 +1,181 @@
-# CyberLab-SOC
+
+# 🛡️ CyberLab-SOC
+
+![Status](https://img.shields.io/badge/Status-En%20cours-orange)
+![Wazuh](https://img.shields.io/badge/Wazuh-5.0.0-blue)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04.1%20LTS-E95420)
+![VMware](https://img.shields.io/badge/VMware-Workstation%20Pro-607078)
+![Domain](https://img.shields.io/badge/Cybersecurity-Blue%20Team-0078D4)
+
+## 📌 Présentation du projet
+
+Dans le cadre de mon Bachelor Administrateur d'Infrastructures Sécurisées (AIS) et de mon intérêt pour la cybersécurité, j'ai entrepris la création d'un laboratoire SOC personnel basé sur Wazuh.
+
+Ce projet vise à mettre en pratique mes connaissances en administration systèmes et réseaux, supervision de sécurité, détection des menaces et réponse aux incidents.
+
+L'objectif est de reproduire, à petite échelle, un environnement de supervision de sécurité permettant d'expérimenter les missions d'un analyste SOC.
+
+## 🎯 Objectifs
+
+- Concevoir une infrastructure virtualisée et isolée.
+- Déployer une solution SIEM/XDR avec Wazuh.
+- Superviser des endpoints Windows et Linux.
+- Centraliser et analyser les événements de sécurité.
+- Détecter les comportements suspects et les vulnérabilités.
+- Simuler des incidents dans un environnement contrôlé.
+- Investiguer les alertes et documenter les résultats.
+
+## 🏗️ Architecture du laboratoire
+
+```mermaid
+flowchart TD
+    HOST["PC hôte - VMware Workstation Pro"]
+    NET["VMnet2 - Host-only<br/>192.168.50.0/24"]
+
+    HOST --- NET
+
+    NET --- SOC["SOC-SRV01<br/>Ubuntu Server<br/>192.168.50.10"]
+    NET --- WIN["WIN-CLIENT01<br/>Windows 11 Enterprise<br/>192.168.50.20"]
+    NET --- LINUX["LINUX-SRV01<br/>Ubuntu Server<br/>192.168.50.30"]
+
+    subgraph WAZUH["Infrastructure Wazuh"]
+        MANAGER["Wazuh Manager"]
+        INDEXER["Wazuh Indexer"]
+        DASHBOARD["Wazuh Dashboard"]
+        MANAGER --> INDEXER
+        INDEXER --> DASHBOARD
+    end
+
+    SOC --- WAZUH
+
+    classDef deployed fill:#166534,color:#fff,stroke:#22c55e
+    classDef planned fill:#334155,color:#fff,stroke:#94a3b8
+
+    class SOC,MANAGER,INDEXER,DASHBOARD deployed
+    class WIN,LINUX planned
+```
+
+> Architecture cible du laboratoire. Les machines clientes sont en cours de déploiement.
+
+## 💻 Infrastructure
+
+### Environnement physique
+
+| Composant | Configuration |
+|---|---|
+| Processeur | AMD Ryzen 7 3800X |
+| Mémoire vive | 32 Go |
+| Stockage | HDD 1 To dédié à l'hébergement du lab |
+| Hyperviseur | VMware Workstation Pro |
+| Système hôte | Windows 10 Pro |
+
+### Machines virtuelles
+
+| Machine | Système | Adresse IP | Rôle | Statut |
+|---|---|---|---|---|
+| SOC-SRV01 | Ubuntu Server 26.04.1 LTS | 192.168.50.10 | Serveur Wazuh | Opérationnel |
+| WIN-CLIENT01 | Windows 11 Enterprise | 192.168.50.20 | Endpoint Windows | En cours |
+| LINUX-SRV01 | Ubuntu Server | 192.168.50.30 | Endpoint Linux | À venir |
+
+## 🛠️ Technologies et outils
+
+| Technologie | Utilisation |
+|---|---|
+| VMware Workstation Pro | Virtualisation |
+| Ubuntu Server | Administration Linux |
+| Windows 11 Enterprise | Endpoint Windows |
+| Wazuh | SIEM / XDR |
+| SSH | Administration à distance |
+| PowerShell | Administration et automatisation |
+| Sysmon | Collecte avancée des événements Windows (prévu) |
+| MITRE ATT&CK | Classification des techniques d'attaque (prévu) |
+
+## 🔐 Sécurité de l'environnement
+
+Le laboratoire repose sur un réseau virtuel Host-only (VMnet2), permettant d'isoler les machines virtuelles du réseau physique.
+
+Un accès NAT temporaire est utilisé pour l'installation des systèmes, le téléchargement des outils et les mises à jour.
+
+Les simulations de sécurité seront réalisées exclusivement dans cet environnement contrôlé, après déconnexion des accès réseau externes.
+
+## 📊 Avancement du projet
+
+### Phase 1 — Infrastructure
+
+- [x] Préparation de l'environnement physique
+- [x] Installation de l'hyperviseur
+- [x] Configuration du réseau virtuel
+- [x] Déploiement du serveur Ubuntu
+- [x] Configuration de l'adressage IP
+- [x] Administration à distance via SSH
+- [x] Tests de connectivité
+- [x] Création d'un snapshot de référence
+
+### Phase 2 — Déploiement du SOC
+
+- [x] Installation de Wazuh
+- [x] Vérification des services
+- [x] Accès au Dashboard
+- [ ] Déploiement du client Windows
+- [ ] Déploiement du serveur Linux
+- [ ] Installation des agents Wazuh
+- [ ] Installation et configuration de Sysmon
+
+### Phase 3 — Détection et investigation
+
+- [ ] Analyse des journaux de sécurité
+- [ ] Détection des vulnérabilités
+- [ ] Audit des configurations de sécurité
+- [ ] Surveillance de l'intégrité des fichiers
+- [ ] Simulation d'incidents
+- [ ] Investigation des alertes
+- [ ] Rédaction de rapports d'incidents
+
+## 🖥️ Dashboard Wazuh
+
+Le serveur Wazuh est déployé selon une architecture All-in-one regroupant les trois composants principaux :
+
+- Wazuh Manager
+- Wazuh Indexer
+- Wazuh Dashboard
+
+Les trois services sont opérationnels.
+
+![Dashboard Wazuh](screenshots/wazuh-dashboard-initial.png)
+
+*Dashboard initial avant le déploiement des agents.*
+
+## 📚 Documentation technique
+
+La documentation sera enrichie progressivement au cours du projet.
+
+Elle présentera les choix techniques, les configurations réalisées, les tests de validation ainsi que les difficultés rencontrées et leurs solutions.
+
+## 🧠 Compétences mobilisées
+
+- Administration systèmes Linux
+- Virtualisation d'infrastructures
+- Configuration réseau et adressage IP
+- Gestion des permissions NTFS
+- Administration à distance via SSH
+- Déploiement d'une solution SIEM/XDR
+- Diagnostic et résolution d'incidents techniques
+- Documentation technique
+
+## ⚠️ Cadre éthique
+
+Ce projet est réalisé exclusivement à des fins pédagogiques, sur une infrastructure personnelle et dans un environnement contrôlé.
+
+## 👩‍💻 À propos
+
+**Inès Saouli**
+
+- Bachelor Administrateur d'Infrastructures Sécurisées (AIS)
+- Certifiée Cisco CyberOps Associate
+- Passionnée par la cybersécurité
+
+[Mon profil GitHub](https://github.com/ines-saouli)
+
+---
+
+Projet initié en décembre 2026 — Documentation évolutive.
