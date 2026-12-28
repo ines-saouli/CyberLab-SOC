@@ -2,7 +2,7 @@
 # Déploiement des agents Wazuh
 
 ## 1. Objectif
-
+ 
 Connecter les endpoints du laboratoire au serveur central Wazuh afin de permettre la remontée et l'analyse des événements de sécurité.
 
 ## 2. Agent Windows
