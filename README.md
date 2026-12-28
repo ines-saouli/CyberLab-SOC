@@ -141,7 +141,7 @@ Le serveur Wazuh est déployé selon une architecture All-in-one regroupant les 
 
 Les trois services sont opérationnels.
 
-![Dashboard Wazuh](screenshots/wazuh-dashboard-initial.png)
+![Dashboard Wazuh](screenshots/06-wazuh-indexer-dashboard.png)
 
 *Dashboard initial avant le déploiement des agents.*
 
