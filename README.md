@@ -104,48 +104,57 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 ### Phase 1 — Infrastructure
 
 - [x] Préparation de l'environnement physique
-- [x] Installation de l'hyperviseur
-- [x] Configuration du réseau virtuel
+- [x] Déploiement de l'environnement virtualisé
+- [x] Configuration du réseau et de l'adressage IP
 - [x] Déploiement du serveur Ubuntu
-- [x] Configuration de l'adressage IP
-- [x] Administration à distance via SSH
-- [x] Tests de connectivité
+- [x] Administration à distance et tests de connectivité
 - [x] Création d'un snapshot de référence
 
 ### Phase 2 — Déploiement du SOC
 
-- [x] Installation de Wazuh
-- [x] Vérification des services
-- [x] Accès au Dashboard
+- [x] Installation et validation de Wazuh
 - [x] Déploiement du client Windows
 - [x] Installation et enrôlement de l'agent Windows
-- [x] Installation de Sysmon
-- [x] Intégration des événements Sysmon à Wazuh
-- [x] Validation de la collecte des logs Windows
+- [x] Installation et intégration de Sysmon
+- [x] Validation de la collecte des journaux Windows
 - [ ] Configuration avancée de Sysmon
-- [ ] Déploiement du serveur Linux
+- [ ] Déploiement d'un endpoint Linux
 - [ ] Installation et enrôlement de l'agent Linux
 
-### Phase 3 — Détection et investigation
+### Phase 3 — Detection Engineering
+
+- [x] Création de règles de détection personnalisées
+- [x] Déploiement de detectors
+- [x] Corrélation des événements d'authentification
+- [x] Développement de monitors et triggers OpenSearch
+- [x] Detection Tuning et dépannage via API
+- [x] Validation des tests positifs et négatifs du monitor
+- [ ] Validation complète des tests négatifs des règles
+- [ ] Validation du mapping natif MITRE ATT&CK
+
+### Phase 4 — Threat Hunting et investigation
 
 - [x] Recherche d'événements avec DQL
-- [x] Première analyse d'un événement de sécurité
-- [x] Analyse d'un arbre de processus
-- [x] Première classification MITRE ATT&CK
-- [x] Création de règles de détection personnalisées
-- [x] Déploiement d'un Detector
-- [x] Correction d'un faux négatif
-- [x] Validation des tests positifs
-- [x] Rollback d'une configuration de détection
-- [ ] Validation complète du test négatif
-- [ ] Validation du mapping natif MITRE ATT&CK
-- [ ] Corrélation des événements
+- [x] Analyse des créations de processus
+- [x] Analyse des échecs d'authentification
+- [x] Classification MITRE ATT&CK
+- [ ] Investigation complète d'un incident
+- [ ] Construction de chronologies d'incidents
+
+### Phase 5 — Gestion de la posture de sécurité
+
 - [ ] Détection des vulnérabilités
 - [ ] Audit des configurations de sécurité (SCA)
 - [ ] Surveillance de l'intégrité des fichiers (FIM)
-- [ ] Simulation d'incidents
-- [ ] Investigation des alertes
-- [ ] Rédaction de rapports d'incidents
+- [ ] Durcissement des systèmes
+
+### Phase 6 — Réponse aux incidents
+
+- [ ] Simulation d'incidents de sécurité
+- [ ] Qualification et priorisation des alertes
+- [ ] Procédures de réponse aux incidents
+- [ ] Rédaction de rapports d'investigation
+- [ ] Recommandations de remédiation
 
 
 ## 🖥️ Dashboard Wazuh
@@ -179,6 +188,7 @@ Le premier agent Windows a été déployé et enregistré avec succès auprès d
 | [Déploiement des agents](docs/04-deploiement-agents.md) | Supervision des endpoints |
 | [Intégration Sysmon](docs/05-integration-sysmon.md) | Collecte avancée des logs et première investigation SOC |
 | [Detection Engineering](docs/06-detection-engineering.md) | Règle Sigma, tests, optimisation et résolution de dysfonctionnements |
+| [Corrélation des authentifications](docs/07-correlation-authentification.md) | Détection des échecs répétés, agrégations et Detection Tuning |
 
 ## 🧠 Compétences mobilisées
 
