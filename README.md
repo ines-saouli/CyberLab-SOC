@@ -132,7 +132,13 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 - [x] Première analyse d'un événement de sécurité
 - [x] Analyse d'un arbre de processus
 - [x] Première classification MITRE ATT&CK
-- [ ] Création de règles de détection personnalisées
+- [x] Création de règles de détection personnalisées
+- [x] Déploiement d'un Detector
+- [x] Correction d'un faux négatif
+- [x] Validation des tests positifs
+- [x] Rollback d'une configuration de détection
+- [ ] Validation complète du test négatif
+- [ ] Validation du mapping natif MITRE ATT&CK
 - [ ] Corrélation des événements
 - [ ] Détection des vulnérabilités
 - [ ] Audit des configurations de sécurité (SCA)
@@ -172,6 +178,7 @@ Le premier agent Windows a été déployé et enregistré avec succès auprès d
 | [Déploiement Wazuh](docs/03-deploiement-wazuh.md) | Installation et validation du SIEM/XDR |
 | [Déploiement des agents](docs/04-deploiement-agents.md) | Supervision des endpoints |
 | [Intégration Sysmon](docs/05-integration-sysmon.md) | Collecte avancée des logs et première investigation SOC |
+| [Detection Engineering](docs/06-detection-engineering.md) | Règle Sigma, tests, optimisation et résolution de dysfonctionnements |
 
 ## 🧠 Compétences mobilisées
 
