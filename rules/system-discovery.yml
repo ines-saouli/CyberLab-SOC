@@ -1,0 +1,40 @@
+
+id: 30e1e158-5ddb-4aea-9712-2b7670b604b5
+
+metadata:
+  title: CyberLab - System Discovery
+  author: Ines Saouli
+  description: Detects Windows system discovery commands using Sysmon process creation events.
+
+status: experimental
+level: low
+enabled: true
+
+logsource:
+  category: process_creation
+  product: cyberlab_detection
+
+detection:
+  selection:
+    event.dataset: sysmon
+    event.code: "1"
+    process.name:
+      - whoami.exe
+      - WHOAMI.EXE
+      - hostname.exe
+      - HOSTNAME.EXE
+      - ipconfig.exe
+      - ipconfig.Exe
+      - IPCONFIG.EXE
+  condition: selection
+
+falsepositives:
+  - Legitimate system administration
+  - Network troubleshooting
+  - User activity
+
+tags:
+  - attack.discovery
+  - attack.t1033
+  - attack.t1082
+  - attack.t1016
