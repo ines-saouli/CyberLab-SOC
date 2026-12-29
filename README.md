@@ -98,6 +98,7 @@ Un accès NAT temporaire est utilisé pour l'installation des systèmes, le tél
 
 Les simulations de sécurité seront réalisées exclusivement dans cet environnement contrôlé, après déconnexion des accès réseau externes.
 
+
 ## 📊 Avancement du projet
 
 ### Phase 1 — Infrastructure
@@ -116,20 +117,30 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 - [x] Installation de Wazuh
 - [x] Vérification des services
 - [x] Accès au Dashboard
-- [ ] Déploiement du client Windows
+- [x] Déploiement du client Windows
+- [x] Installation et enrôlement de l'agent Windows
+- [x] Installation de Sysmon
+- [x] Intégration des événements Sysmon à Wazuh
+- [x] Validation de la collecte des logs Windows
+- [ ] Configuration avancée de Sysmon
 - [ ] Déploiement du serveur Linux
-- [ ] Installation des agents Wazuh
-- [ ] Installation et configuration de Sysmon
+- [ ] Installation et enrôlement de l'agent Linux
 
 ### Phase 3 — Détection et investigation
 
-- [ ] Analyse des journaux de sécurité
+- [x] Recherche d'événements avec DQL
+- [x] Première analyse d'un événement de sécurité
+- [x] Analyse d'un arbre de processus
+- [x] Première classification MITRE ATT&CK
+- [ ] Création de règles de détection personnalisées
+- [ ] Corrélation des événements
 - [ ] Détection des vulnérabilités
-- [ ] Audit des configurations de sécurité
-- [ ] Surveillance de l'intégrité des fichiers
+- [ ] Audit des configurations de sécurité (SCA)
+- [ ] Surveillance de l'intégrité des fichiers (FIM)
 - [ ] Simulation d'incidents
 - [ ] Investigation des alertes
 - [ ] Rédaction de rapports d'incidents
+
 
 ## 🖥️ Dashboard Wazuh
 
@@ -160,6 +171,7 @@ Le premier agent Windows a été déployé et enregistré avec succès auprès d
 | [Infrastructure](docs/02-infrastructure.md) | Virtualisation et administration système |
 | [Déploiement Wazuh](docs/03-deploiement-wazuh.md) | Installation et validation du SIEM/XDR |
 | [Déploiement des agents](docs/04-deploiement-agents.md) | Supervision des endpoints |
+| [Intégration Sysmon](docs/05-integration-sysmon.md) | Collecte avancée des logs et première investigation SOC |
 
 ## 🧠 Compétences mobilisées
 
