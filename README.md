@@ -148,10 +148,15 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 
 ### Phase 5 — Gestion de la posture de sécurité
 
-- [ ] Détection des vulnérabilités
+- [x] Surveillance de l'intégrité des fichiers Linux (FIM)
+- [x] Validation des tests de création, modification et suppression
+- [x] Analyse des empreintes cryptographiques
+- [x] Surveillance avancée avec Auditd et Who-data
+- [ ] Surveillance de l'intégrité des fichiers Windows
+- [ ] Détection et analyse des vulnérabilités
 - [ ] Audit des configurations de sécurité (SCA)
-- [ ] Surveillance de l'intégrité des fichiers (FIM)
 - [ ] Durcissement des systèmes
+- [ ] Validation des mesures de remédiation
 
 ### Phase 6 — Réponse aux incidents
 
@@ -193,6 +198,7 @@ Le premier agent Windows a été déployé et enregistré avec succès auprès d
 | [Intégration Sysmon](docs/05-integration-sysmon.md) | Collecte avancée des logs et première investigation SOC |
 | [Detection Engineering](docs/06-detection-engineering.md) | Règle Sigma, tests, optimisation et résolution de dysfonctionnements |
 | [Corrélation des authentifications](docs/07-correlation-authentification.md) | Détection des échecs répétés, agrégations et Detection Tuning |
+| [File Integrity Monitoring](docs/08-fim-linux.md) | Surveillance de l'intégrité, Auditd et attribution des actions avec Who-data |
 
 ## 🧠 Compétences mobilisées
 
