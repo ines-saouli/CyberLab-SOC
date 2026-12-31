@@ -98,6 +98,11 @@ Un accès NAT temporaire est utilisé pour l'installation des systèmes, le tél
 
 Les simulations de sécurité seront réalisées exclusivement dans cet environnement contrôlé, après déconnexion des accès réseau externes.
 
+## 🔎 Rapports d'investigation SOC
+
+| Référence | Scénario | Qualification | Statut |
+|---|---|---|---|
+| [SOC-001](investigations/SOC-001-potential-brute-force.md) | Suspicion de force brute Windows | Benign True Positive | Clôturé |
 
 ## 📊 Avancement du projet
 
@@ -138,8 +143,8 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 - [x] Analyse des créations de processus
 - [x] Analyse des échecs d'authentification
 - [x] Classification MITRE ATT&CK
-- [ ] Investigation complète d'un incident
-- [ ] Construction de chronologies d'incidents
+- [x] Investigation complète d'un incident simulé
+- [x] Construction de chronologies d'incidents
 
 ### Phase 5 — Gestion de la posture de sécurité
 
@@ -150,12 +155,11 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 
 ### Phase 6 — Réponse aux incidents
 
-- [ ] Simulation d'incidents de sécurité
-- [ ] Qualification et priorisation des alertes
 - [ ] Procédures de réponse aux incidents
-- [ ] Rédaction de rapports d'investigation
-- [ ] Recommandations de remédiation
-
+- [x] Simulation d'incidents de sécurité
+- [x] Qualification et priorisation des alertes
+- [x] Rédaction de rapports d'investigation
+- [x] Recommandations de remédiation
 
 ## 🖥️ Dashboard Wazuh
 
