@@ -74,6 +74,10 @@ locale.
 Le code 0xC0000064 indique que le compte ciblé
 n'existe pas.
 
+![Échecs d'authentification](../screenshots/15-investigation-failed-logons.png)
+
+## 5. Chronologie des événements
+
 ## 5. Chronologie des événements
 
 Horodatages exprimés en heure française (CET, UTC+1).
