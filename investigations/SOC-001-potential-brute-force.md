@@ -78,8 +78,6 @@ n'existe pas.
 
 ## 5. Chronologie des événements
 
-## 5. Chronologie des événements
-
 Horodatages exprimés en heure française (CET, UTC+1).
 
 | Heure | Événement | Description |
