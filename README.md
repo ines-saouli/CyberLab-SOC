@@ -122,9 +122,9 @@ Les simulations de sécurité seront réalisées exclusivement dans cet environn
 - [x] Installation et enrôlement de l'agent Windows
 - [x] Installation et intégration de Sysmon
 - [x] Validation de la collecte des journaux Windows
-- [ ] Configuration avancée de Sysmon
-- [ ] Déploiement d'un endpoint Linux
-- [ ] Installation et enrôlement de l'agent Linux
+- [x] Déploiement d'un endpoint Linux
+- [x] Installation et enrôlement de l'agent Linux
+- [x] Validation de la collecte des journaux Linux
 
 ### Phase 3 — Detection Engineering
 
