@@ -76,7 +76,7 @@ File Integrity Monitoring de Wazuh.
 | Modification | modified | Medium | PASS |
 | Suppression | deleted | Medium | PASS |
 
-![Validation du cycle de vie du fichier](../screenshots/20-fim-linux-lifecycle-validation.png)
+![Validation du cycle de vie du fichier](../screenshots/20-fim-linux-lifecycle-validation.PNG)
 
 ## 5. Analyse des modifications
 
@@ -102,7 +102,7 @@ d'identifier les attributs ayant changé.
 Les valeurs précédentes et actuelles ont été
 retrouvées dans les champs event.reason et event.original.
 
-![Analyse des changements d'intégrité](../screenshots/21-fim-hash-modification-analysis.png)
+![Analyse des changements d'intégrité](../screenshots/21-fim-hash-modification-analysis.PNG)
 
 Une modification d'intégrité ne constitue pas
 nécessairement une activité malveillante.
@@ -222,7 +222,7 @@ L'analyse du finding a permis de retrouver :
         └── tee (PID 22633, UID 0)
             └── whodata-test02.conf
 
-![Attribution de l'action avec Who-data](../screenshots/22-fim-whodata-attribution.png)
+![Attribution de l'action avec Who-data](../screenshots/22-fim-whodata-attribution.PNG)
 
 Un second test a permis de valider la remontée
 d'un événement de modification avec Who-data.
